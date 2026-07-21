@@ -22,7 +22,8 @@ function BackgroundImage({ src }: { src: string }) {
 }
 
 function useStableImage(src: string) {
-  const [image, setImage] = useState<typeof Image | null>(null);
+  const [image, setImage] = useState<HTMLImageElement | null>(null);
+
   useEffect(() => {
     if (!src) {
       setImage(null);
@@ -137,7 +138,7 @@ function ArtworkLayerNode({
               shapeRef.current = node;
             }
           }}
-          image={image}
+          image={image ?? undefined}
           x={layer.transform.x}
           y={layer.transform.y}
           width={layer.transform.width}
