@@ -1,0 +1,18 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bagBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eefaf3"/>
+      <stop offset="100%" stop-color="#dcefe2"/>
+    </linearGradient>
+    <linearGradient id="bagBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e7e2d6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bagBg)"/>
+  <ellipse cx="400" cy="700" rx="220" ry="26" fill="#00000014"/>
+  <path d="M220 260 h360 l30 400 c4 26 -16 48 -42 48 h-336 c-26 0 -46 -22 -42 -48 z" fill="url(#bagBody)" stroke="#00000012"/>
+  <path d="M300 260 c0 -70 40 -120 100 -120 s100 50 100 120" fill="none" stroke="#8a8577" stroke-width="16" stroke-linecap="round"/>
+  <rect x="260" y="320" width="280" height="70" rx="6" fill="#00000008"/>
+  <rect x="290" y="420" width="220" height="220" rx="10" fill="#ffffffb5" stroke="#00000010"/>
+</svg>

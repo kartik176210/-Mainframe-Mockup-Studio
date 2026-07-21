@@ -1,0 +1,17 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pouchBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef2f2"/>
+      <stop offset="100%" stop-color="#fbe0e0"/>
+    </linearGradient>
+    <linearGradient id="pouchBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4efe6"/>
+      <stop offset="100%" stop-color="#ded5c3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#pouchBg)"/>
+  <ellipse cx="400" cy="700" rx="190" ry="24" fill="#00000014"/>
+  <path d="M240 220 c-10 0 -14 10 -8 18 l30 40 c-30 40 -42 90 -42 150 v170 c0 60 44 90 110 90 h140 c66 0 110 -30 110 -90 v-170 c0 -60 -12 -110 -42 -150 l30 -40 c6 -8 2 -18 -8 -18 z" fill="url(#pouchBody)" stroke="#00000012"/>
+  <rect x="240" y="210" width="320" height="34" rx="10" fill="#c8bda6"/>
+  <rect x="280" y="380" width="240" height="240" rx="10" fill="#ffffffb0" stroke="#00000010"/>
+</svg>
